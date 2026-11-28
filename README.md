@@ -21,4 +21,4 @@ Os testes usam o cliente de teste do Flask, que nunca abre a porta real nem roda
 ## Quem fez o quê
 **Gabriel (aluno A, dono do repositório, porta 5015, mensagem "Olá da dupla 15"):** criou a página de status que roda os testes antes de publicar (passo 2), conferiu que a imagem do ghcr.io estava pública e reexecutou o job que tinha falhado (passo 5), fez o rollback no repositório com `git revert` e publicou a v3 (passo 10) e escreveu a primeira parte deste README.
 
-**Ana Júlia (aluna B):** A completar pelo aluno B
+**Ana Júlia (aluna B, colaboradora, porta 5015):** adicionou ao Dockerfile as linhas `ARG` e `ENV` para a API ler a versão e criou o fluxo que publica a imagem no ghcr.io a cada tag `v*` (passo 3), publicou a v1 (passo 4), simulou a falha publicando a v2 com a porta trocada para 5016 (passo 7), mostrou que o `curl` da v2 falhava e que os logs apontavam a porta errada (passo 8) e fez o rollback operacional para a v1 em cerca de 0,8 s (passo 9).
